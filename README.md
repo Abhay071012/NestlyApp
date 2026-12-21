@@ -212,6 +212,14 @@ Project Name: NESTLY – AI-Powered Stay & Travel Platform
 Project Type: Full-Stack Web Development Project
 Domain: Property Booking & Travel Planning
 
+## 🌐 Live Demo
+
+Experience NESTLY here:
+
+🔗 **[Visit NESTLY – Live Website](https://nestlyapp.netlify.app/)**
+
+Explore the platform and experience its property browsing, booking workflow, and AI-powered travel planning features.
+
 ⭐ If you find this project interesting, feel free to explore the repository!
 
 Built with ❤️ using React, Node.js, Express, MongoDB, and Groq AI.
