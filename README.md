@@ -1,8 +1,8 @@
-# 🏡 HOMELYHUB – Property Booking Platform
+# 🏡 NESTLY – AI-Powered Stay & Travel Platform
 
-**HOMELYHUB** is a full-stack property booking platform designed to connect travellers with property owners. It allows users to explore available properties, manage accommodation listings, make bookings, and use AI-powered tools to simplify travel planning.
+**NESTLY** is a full-stack property booking and travel platform designed to connect travellers with property owners. It allows users to explore properties, manage accommodation listings, make bookings, and leverage AI-powered tools to simplify travel planning.
 
-The platform combines property management, booking functionality, and AI-powered assistance to provide a convenient accommodation and travel-planning experience.
+The platform combines property management, booking functionality, and AI-powered assistance to deliver a convenient accommodation and travel-planning experience.
 
 ## ✨ Key Features
 
@@ -46,7 +46,7 @@ The platform combines property management, booking functionality, and AI-powered
 | Frontend | React.js 18, Vite |
 | State Management | Redux Toolkit |
 | Routing | React Router DOM |
-| Styling & UI | CSS, Ant Design |
+| UI | CSS, Ant Design |
 | HTTP Requests | Axios |
 | Backend | Node.js, Express.js |
 | Database | MongoDB, Mongoose |
@@ -59,10 +59,10 @@ The platform combines property management, booking functionality, and AI-powered
 
 ## 🏗️ Project Architecture
 
-HOMELYHUB follows a client-server architecture.
+NESTLY follows a client-server architecture.
 
 1. **Frontend:** React.js provides the user interface and manages application state using Redux Toolkit.
-2. **API Communication:** Axios sends HTTP requests from the frontend to the backend.
+2. **API Communication:** Axios sends HTTP requests between the frontend and backend.
 3. **Backend:** Node.js and Express.js handle API requests, authentication, business logic, and integrations.
 4. **Database:** MongoDB stores user, property, and booking information.
 5. **External Services:** Groq AI, ImageKit, Nodemailer, and mapping services provide additional functionality.
@@ -77,10 +77,8 @@ The project primarily uses the following MongoDB models:
 
 ## 📂 Project Structure
 
-The project is organized into separate frontend and backend applications.
-
 ```text
-HOMELYHUB/
+NESTLY/
 │
 ├── client/                 # React frontend
 │   ├── src/
@@ -102,14 +100,11 @@ HOMELYHUB/
 └── README.md
 ```
 
-*Note: Directory names are illustrative. Update them to match the actual repository structure.*
+*Note: Directory names are illustrative. Update them according to the actual repository structure.*
 
 ## ⚙️ Installation & Setup
 
 ### Prerequisites
-
-Make sure you have the following installed:
-
 - Node.js
 - npm
 - MongoDB
@@ -119,7 +114,7 @@ Make sure you have the following installed:
 
 ```bash
 git clone https://github.com/Abhay071012/NestlyApp
-cd HOMELYHUB
+cd NESTLY
 ```
 
 ### 2. Install Frontend Dependencies
@@ -138,75 +133,4 @@ npm install
 
 ### 4. Configure Environment Variables
 
-Create a `.env` file in the backend directory and configure the required environment variables for:
-
-- MongoDB connection
-- Server port
-- JWT authentication
-- Frontend origin / CORS
-- Groq API key
-- ImageKit credentials
-- Email service configuration
-
-Use the exact variable names expected by your backend source code. Never commit secret API keys or credentials to GitHub.
-
-### 5. Run the Application
-
-Start the backend and frontend in separate terminals using the development scripts defined in their respective `package.json` files.
-
-```bash
-# Backend
-npm run dev
-```
-
-```bash
-# Frontend
-npm run dev
-```
-
-## 🔄 Application Workflow
-
-1. Users register or log in to the platform.
-2. Travellers browse, search, and filter property listings.
-3. Property owners add accommodation details and upload images.
-4. Travellers select a property and proceed through the booking workflow.
-5. Users can view their booking history and details.
-6. Users can generate AI-powered property descriptions and travel itineraries.
-
-## 🚀 Deployment
-
-The project uses:
-
-- **Frontend:** Netlify
-- **Backend:** Vercel
-- **Database:** MongoDB
-
-Deployment configuration requires the appropriate environment variables and service credentials.
-
-## 🔮 Future Enhancements
-
-- Integration of a real payment gateway.
-- Improved booking availability and date-conflict validation.
-- Enhanced search and filtering capabilities.
-- Automated unit and integration testing.
-- Improved AI recommendation accuracy.
-- Better performance, scalability, and user experience.
-
-## ⚠️ Current Limitations
-
-- The payment workflow is simulated; no real payment gateway is integrated.
-- Booking availability validation can be improved.
-- AI-generated content may require manual review.
-- Automated testing is not yet configured.
-
-## 👨‍💻 Project Information
-
-**Project Name:** HOMELYHUB – Property Booking Platform  
-**Project Type:** Full-Stack Web Development Project  
-**Domain:** Property Booking & Travel Planning
-
----
-
-⭐ If you find this project interesting, feel free to explore the repository!
-
-**Built with ❤️ using React, Node.js, Express, MongoDB, and Groq AI.**
+Create a `.env` file in the backend directory and configure the
