@@ -134,3 +134,84 @@ npm install
 ### 4. Configure Environment Variables
 
 Create a `.env` file in the backend directory and configure the
+MongoDB connection
+
+Server port
+
+JWT authentication
+
+Frontend origin / CORS
+
+Groq API key
+
+ImageKit credentials
+
+Email service configuration
+
+Use the exact variable names expected by the source code. Never upload secret credentials or API keys to GitHub.
+
+5. Run the Application
+
+Run the backend and frontend in separate terminals using the scripts defined in their respective package.json files.
+
+# Backend
+npm run dev
+
+# Frontend
+npm run dev
+
+🔄 Application Workflow
+
+Users register or log in to the platform.
+
+Travellers browse, search, and filter property listings.
+
+Property owners add accommodation details and upload images.
+
+Travellers select a property and proceed through the booking workflow.
+
+Users can view their booking history and details.
+
+Users can generate AI-powered property descriptions and travel itineraries.
+
+🚀 Deployment
+
+Frontend: Netlify
+
+Backend: Vercel
+
+Database: MongoDB
+
+🔮 Future Enhancements
+
+Integration of a real payment gateway.
+
+Improved booking availability and date-conflict validation.
+
+Enhanced search and filtering capabilities.
+
+Automated unit and integration testing.
+
+Improved AI recommendation accuracy.
+
+Better performance, scalability, and user experience.
+
+⚠️ Current Limitations
+
+Payment workflow is simulated; no real payment gateway is integrated.
+
+Booking availability validation can be improved.
+
+AI-generated content may require manual review.
+
+Automated testing is not yet configured.
+
+👨‍💻 Project Information
+
+Project Name: NESTLY – AI-Powered Stay & Travel Platform
+Project Type: Full-Stack Web Development Project
+Domain: Property Booking & Travel Planning
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+Built with ❤️ using React, Node.js, Express, MongoDB, and Groq AI.
